@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="gmods logo">
+  <rect width="128" height="128" rx="24" fill="#d7ecdf"/>
+  <path d="M29 83c8 17 24 26 42 24 18-2 30-15 34-32 3-12-2-28-12-38-12-12-31-14-47-6-16 8-26 29-17 52z" fill="#6abf69" stroke="#171b16" stroke-width="5"/>
+  <circle cx="51" cy="55" r="7" fill="#171b16"/>
+  <circle cx="81" cy="55" r="7" fill="#171b16"/>
+  <path d="M49 79c12 8 24 8 36 0" fill="none" stroke="#171b16" stroke-width="6" stroke-linecap="round"/>
+  <path d="M35 32l-13-9M94 32l13-9" stroke="#d94b37" stroke-width="7" stroke-linecap="round"/>
+  <path d="M29 95h70" stroke="#171b16" stroke-width="5" stroke-linecap="round"/>
+  <path d="M40 89v12M56 89v12M72 89v12M88 89v12" stroke="#2d6a9f" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="40" cy="101" r="5" fill="#f4c84f" stroke="#171b16" stroke-width="3"/>
+  <circle cx="56" cy="101" r="5" fill="#f4c84f" stroke="#171b16" stroke-width="3"/>
+  <circle cx="72" cy="101" r="5" fill="#f4c84f" stroke="#171b16" stroke-width="3"/>
+  <circle cx="88" cy="101" r="5" fill="#f4c84f" stroke="#171b16" stroke-width="3"/>
+</svg>
